@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey+I'm+Aymen Elyaakoubi+👋;Second-Year+Digital+Development+Student;Mobile+Applications+Specialization;Android+%7C+Kotlin+%7C+Jetpack+Compose;Looking+for+an+onsite+internship+(Stage)" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey+I%27m+Aymen+Elyaakoubi+%F0%9F%91%8B;Second-Year+Digital+Development+Student;Mobile+Applications+Specialization;Android+%7C+Kotlin+%7C+Jetpack+Compose;Looking+for+an+onsite+internship+%28Stage%29" alt="Typing SVG">
   </a>
 </p>
 
