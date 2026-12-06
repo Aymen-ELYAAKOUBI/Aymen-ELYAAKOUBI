@@ -2,11 +2,10 @@
   <img src="madara.gif" width="400" alt="Madara GIF">
 </p>
 
-<h1 align="center">Hey, I'm Aymen Elyaakoubi 👋</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Second-Year+Digital+Development+Student;Mobile+Applications+Specialization;Android+%7C+Kotlin+%7C+Jetpack+Compose;Looking+for+an+onsite+internship+(Stage)" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey, I'm Aymen Elyaakoubi;Second-Year+Digital+Development+Student;Mobile+Applications+Specialization;Android+%7C+Kotlin+%7C+Jetpack+Compose;Looking+for+an+onsite+internship+(Stage)" alt="Typing SVG">
   </a>
 </p>
 
@@ -60,7 +59,7 @@ I'm a **Second-Year Specialized Technician** student in **Digital Development �
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
     </td>
     <td width="33%" valign="top">
-      <h3>🚚 Delivery Tracking</h3>
+      <h3>🚚 Trivex Delivery</h3>
       <sub><b>Multi-Role Logistics Platform</b></sub>
       <br><br>
       Built a logistics platform with three user roles, each with its own workflow and data access.
