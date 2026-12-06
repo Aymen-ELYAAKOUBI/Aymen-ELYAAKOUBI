@@ -105,4 +105,3 @@ Open to internship opportunities in Android and software development.
 - LinkedIn: [aymen-el-yaakoubi](https://www.linkedin.com/in/aymen-el-yaakoubi-9907133aa)
 - Portfolio: [my-portfolio-beta-eight-27.vercel.app](https://my-portfolio-beta-eight-27.vercel.app)
 - GitHub: [@Aymen-ELYAAKOUBI](https://github.com/Aymen-ELYAAKOUBI)
-- 
