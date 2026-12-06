@@ -1,22 +1,23 @@
-&#x20;\<p align="center">
-&#x20; \<img src="madara.gif" width="400" alt="Madara GIF">
-\</p>
 
-\<p align="center">
-&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=I)'m+Aymen+Elyaakoubi;Second-Year+Digital+Development+Student;Mobile+Applications+Specialization;Android+%7C+Kotlin+%7C+Jetpack+Compose" alt="Typing SVG">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="madara.gif" width="400" alt="Madara GIF">
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=I'm+Aymen+Elyaakoubi;Second-Year+Digital+Development+Student;Mobile+Applications+Specialization;Android+%7C+Kotlin+%7C+Jetpack+Compose" alt="Typing SVG">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FF4B4B&center=true&vCenter=true&width=500&lines=My+Digital+Toolbelt](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&pause=1000\&color=FF4B4B\&center=true\&vCenter=true\&width=500\&lines=My+Digital+Toolbelt)" alt="My Digital Toolbelt">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FF4B4B&center=true&vCenter=true&width=500&lines=My+Digital+Toolbelt" alt="My Digital Toolbelt">
+  </a>
+</p>
 
-\<img src="[https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHBicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJp/L1R1tvIMcyH9S/giphy.gif](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHBicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJp/L1R1tvIMcyH9S/giphy.gif)" align="right" width="160" alt="Coding GIF">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHBicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJicWJp/L1R1tvIMcyH9S/giphy.gif" align="right" width="160" alt="Coding GIF">
 
 - 🎓 **Education:** Second-Year Specialized Technician student in Digital Development – Mobile Applications at CMC Rabat / Tamesna, Morocco.
 - 📱 **Main Focus:** Native Android application development using Kotlin and Jetpack Compose.
@@ -27,15 +28,15 @@
 - 🧪 **Practical Experience:** Building academic and personal projects involving mobile apps, desktop software, web technologies, and hardware prototypes.
 - 🎯 **Career Goal:** Seeking an onsite Software or Mobile Development internship (Stage).
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ---
 
-\<p align="center">
-&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=My+Featured+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=500\&lines=My+Featured+Projects)" alt="Featured Projects">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=My+Featured+Projects" alt="Featured Projects">
+  </a>
+</p>
 
 ### 🔹 RIGX – PC Builder & Hardware Compatibility
 
@@ -106,17 +107,17 @@ Additional development experience through academic and collaborative projects:
 
 ---
 
-\<p align="center">
-&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FF4B4B&center=true&vCenter=true&width=500&lines=My+Digital+Skills](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&pause=1000\&color=FF4B4B\&center=true\&vCenter=true\&width=500\&lines=My+Digital+Skills)" alt="My Digital Skills">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FF4B4B&center=true&vCenter=true&width=500&lines=My+Digital+Skills" alt="My Digital Skills">
+  </a>
+</p>
 
 ### 📱 Mobile Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&theme=dark](https://skillicons.dev/icons?i=kotlin,androidstudio,flutter\&theme=dark)" alt="Mobile Development Skills">
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter&theme=dark" alt="Mobile Development Skills">
+</p>
 
 **Additional technologies:** Jetpack Compose, Material 3, XML Layouts, Gradle Kotlin DSL, Coroutines, Flow, Room Database, WorkManager.
 
@@ -124,17 +125,17 @@ Additional development experience through academic and collaborative projects:
 
 ### 💻 Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,php,js,c&theme=dark](https://skillicons.dev/icons?i=python,php,js,c\&theme=dark)" alt="Programming Languages">
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,php,js,c&theme=dark" alt="Programming Languages">
+</p>
 
 **Additional concepts:** Object-Oriented Programming (OOP), problem-solving, application logic, and structured programming.
 
 ### 🌐 Web Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,php&theme=dark](https://skillicons.dev/icons?i=html,css,js,php\&theme=dark)" alt="Web Development Skills">
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php&theme=dark" alt="Web Development Skills">
+</p>
 
 **Additional technologies:** Responsive Design, Flask.
 
@@ -142,9 +143,9 @@ Additional development experience through academic and collaborative projects:
 
 ### ☁️ Cloud & Databases
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=firebase,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=firebase,mysql,sqlite\&theme=dark)" alt="Cloud and Database Skills">
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=firebase,mysql,sqlite&theme=dark" alt="Cloud and Database Skills">
+</p>
 
 **Additional technologies:** Firebase Authentication, Cloud Firestore, Room Database.
 
@@ -152,9 +153,9 @@ Additional development experience through academic and collaborative projects:
 
 ### 🔧 Tools & Development Practices
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm,arduino&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,pycharm,arduino\&theme=dark)" alt="Development Tools">
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,arduino&theme=dark" alt="Development Tools">
+</p>
 
 **Additional technologies:** Clean Architecture, Android Studio, Tkinter, Pygame, ESP32, Gradle Kotlin DSL.
 
@@ -172,45 +173,56 @@ Additional development experience through academic and collaborative projects:
 
 ---
 
-\<p align="center">
-&#x20; \<img src="aizen.gif" width="400" alt="Aizen GIF">
-\</p>
+<p align="center">
+  <img src="aizen.gif" width="400" alt="Aizen GIF">
+</p>
 
-\<div align="center">
-&#x20; \<table>
-&#x20;   \<tr>
-&#x20;     \<td>
-&#x20;       \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aymen-ELYAAKOUBI&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aymen-ELYAAKOUBI\&theme=tokyonight)" alt="GitHub Statistics">
-&#x20;     \</td>
-&#x20;     \<td>
-&#x20;       \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aymen-ELYAAKOUBI&theme=tokyonight&utcOffset=0](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aymen-ELYAAKOUBI\&theme=tokyonight\&utcOffset=0)" alt="Productive Time">
-&#x20;     \</td>
-&#x20;   \</tr>
-&#x20; \</table>
-\</div>
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aymen-ELYAAKOUBI&theme=tokyonight" alt="GitHub Statistics">
+      </td>
+      <td>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aymen-ELYAAKOUBI&theme=tokyonight&utcOffset=0" alt="Productive Time">
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/aymen-el-yaakoubi-9907133aa](https://www.linkedin.com/in/aymen-el-yaakoubi-9907133aa)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="[https://my-portfolio-beta-eight-27.vercel.app](https://my-portfolio-beta-eight-27.vercel.app)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Aymen-ELYAAKOUBI](https://github.com/Aymen-ELYAAKOUBI)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aymen-el-yaakoubi-9907133aa" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://my-portfolio-beta-eight-27.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://github.com/Aymen-ELYAAKOUBI" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)"             srcset="[https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake-dark.svg)">     \<source media="(prefers-color-scheme: light)"             srcset="[https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake.svg)">     \<img alt="GitHub contribution grid snake animation"          src="[https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake.svg)">   \</picture> \</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation"
+         src="https://raw.githubusercontent.com/Aymen-ELYAAKOUBI/Aymen-ELYAAKOUBI/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Aymen-ELYAAKOUBI&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Aymen-ELYAAKOUBI\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aymen-ELYAAKOUBI&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
+</p>
 
-\<p align="center">
-&#x20; \<i>"Wake up to reality. Growth begins where your comfort zone ends."\</i>
-\</p>
+<p align="center">
+  <i>"Wake up to reality. Growth begins where your comfort zone ends."</i>
+</p>
